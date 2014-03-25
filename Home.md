@@ -1,20 +1,21 @@
-
 maxima-odesolve: a collection of ODE solvers for the maxima CAS.
 
-current: kovacic.mac Kovacic algorithm for solving second order linear ODE's with Liouvillian solutions
+## current: 
+**kovacic.mac** 
+Kovacic algorithm for solving second order linear ODE's with Liouvillian solutions
 
-To add: 
+## To add: 
 
-**separable.mac **
+**separable.mac**
 A solver for separable first order ODE's that is not based on pattern matching, based on the paper of Cid
 
-**odetype.mac **
+**odetype.mac**
 determines the type of first order ODE (separable, homogeneous, etc.)
 
-**genus.mac **
+**genus.mac**
 determines the genus of the equation
 
-**Lie.mac **
+**Lie.mac**
 symmetry method based on paper of Kolokolnikov to solve first order ODE's
 
 **odesystem.mac**
