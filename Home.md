@@ -2,7 +2,9 @@ maxima-odesolve: a collection of ODE solvers for the maxima CAS.
 
 ## current: 
 **kovacic.mac** 
-Kovacic algorithm for solving second order linear ODE's with Liouvillian solutions
+Kovacic algorithm for solving second order linear ODE's with Liouvillian solutions. This algorithm is part of the Maxima CAS, a symbolic mathematics package, see:
+
+http://maxima.sourceforge.net/
 
 ## To add: 
 
