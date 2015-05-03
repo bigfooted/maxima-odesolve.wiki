@@ -1,10 +1,11 @@
-maxima-odesolve: a collection of ODE solvers for the maxima CAS.
+maxima-odesolve: a collection of ODE solvers for the maxima CAS, see http://maxima.sourceforge.net/
 
 ## current: 
 **kovacic.mac** 
-Kovacic algorithm for solving second order linear ODE's with Liouvillian solutions. This algorithm is part of the Maxima CAS, a symbolic mathematics package, see:
+Kovacic algorithm for solving second order linear ODE's with Liouvillian solutions. This algorithm is now part of maxima. This code is based on Smith (1984) and Saunders (1981) .
 
-http://maxima.sourceforge.net/
+**prellesinger.mac**
+The Prelle Singer method for solving first order ODE's that have solutions containing elementary functions. This code is based on Shtokhamer (1988).
 
 ## To add: 
 
