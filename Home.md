@@ -1,6 +1,6 @@
 maxima-odesolve: a collection of ODE solvers for the maxima CAS, see http://maxima.sourceforge.net/
 
-The purpose of this package is to provide general solver for linear and nonlinear ordinary differential equations using a systematic approach. The general solver is a wrapper for a sequence of solvers that tackle specific ODEs, but we try to limit the number specialized routines. The core of the solver is the Prelle-Singer method, which can systematically search for Liouvillian solutions of first order ODEs. This method can be extended to search for Liouvillian solutions of nth order ODE's. If no Liouvillian solution can be found, a search for common Lie point symmetries is performed.
+The purpose of this package is to provide general solvers for linear and nonlinear ordinary differential equations using a systematic approach. The general solver is a wrapper for a sequence of solvers that tackle specific (but general) ODEs, but we try to limit the number specialized routines. The core of the solver is the Prelle-Singer method, which can systematically search for Liouvillian solutions of first order ODEs. This method can be extended to search for Liouvillian solutions of nth order ODE's. If no Liouvillian solution can be found, a search for common Lie point symmetries is performed.
 
 For second order and higher order methods, first a Loewy decomposition is performed to simplify the problem. 
 
