@@ -1,4 +1,5 @@
 Function: **prellesingerODE**
+
 _prellesingerODE(ode,y,x,[options])_
 Tries to find the explicit analytic solution of a linear or nonlinear first order ordinary differential equation by looking for invariant algebraic curves. returns the solution or false when the solution could not be found. In principle, the prelle-singer method can find the solution of the ODE if the solution is Liouvillian, i.e. it can be written in terms of a finite number of exponentials, integrals or algebraic functions.
 
