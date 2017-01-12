@@ -21,13 +21,13 @@ If 'searchExponentialFactors = true then the Prelle-Singer method will try to fi
 
 
 
-**'returnDarboux = {true,false}
+**'returnDarboux = {true,false}**
 
 default value : false
 
 if 'returnDarboux = true, then the Prelle-Singer method will return the Darboux polynomials, its multiplicities, and the exponential factors. This setting will overrule 'returnIntFactor.
 
-**'returnIntFactor = {true,false}
+**'returnIntFactor = {true,false}**
 
 default value : false
 if 'returnIntFactor = true, then the Prelle-Singer method will return the integrating factor of the ode. This setting will overrule 'returnExplicit.
