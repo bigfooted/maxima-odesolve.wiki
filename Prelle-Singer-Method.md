@@ -2,7 +2,8 @@ Function: **prellesingerODE**
 
 _prellesingerODE(ode,y,x,[options])_
 
-Tries to find the explicit analytic solution of a linear or nonlinear first order ordinary differential equation by looking for invariant algebraic curves (IAC's). Returns the solution or false when the solution could not be found. In principle, the Prelle-Singer method can find the solution of the ODE if the solution is Liouvillian, i.e. it can be written in terms of a finite number of exponentials, integrals or algebraic functions.
+The Prelle-Singer method tries to find the explicit analytic solution of a linear or nonlinear first order ordinary differential equation by looking for invariant algebraic curves (IAC's), also known as Darboux polynomials. It returns the solution, or false when the solution could not be found. In principle, the Prelle-Singer method can find the solution of the ODE if the solution is Liouvillian, i.e. it can be written in terms of a finite number of exponentials, integrals or algebraic functions.
+
 
 optional arguments:
 
