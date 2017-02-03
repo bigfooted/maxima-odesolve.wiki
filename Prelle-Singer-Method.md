@@ -109,11 +109,8 @@ prints all debugging messages with a value smaller than or equal to DEBUGFLAG. v
 
 
 **Bibliography**
-Y.K. Man - Computing Closed Form Solutions of First Order ODEs Using the Prelle-Singer Procedure,
 
-J. Symbolic Computation 16,1993 
+Y.K. Man - _Computing Closed Form Solutions of First Order ODEs Using the Prelle-Singer Procedure_, J. Symbolic Computation 16,1993 
 
 
-Duarte, Duarte, da Mota - A method to tackle first-order ordinary differential equations with Liouvillian functions in the solution
-
-Journal of Physics A 35(17),2002
+Duarte, Duarte, da Mota - _A method to tackle first-order ordinary differential equations with Liouvillian functions in the solution_ , Journal of Physics A 35(17),2002
