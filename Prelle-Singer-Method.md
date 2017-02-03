@@ -107,3 +107,9 @@ default value : 1
 
 prints all debugging messages with a value smaller than or equal to DEBUGFLAG. values range from 0 (no debugging output) to 5 (print everything). 
 
+
+**Bibliography**
+Y.K. Man - Computing Closed Form Solutions of First Order ODEs Using the Prelle-Singer Procedure,
+J. Symbolic Computation 16,1993 
+Duarte, Duarte, da Mota - A method to tackle first-order ordinary differential equations with Liouvillian functions in the solution
+Journal of Physics A 35(17),2002
