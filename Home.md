@@ -10,7 +10,7 @@ For second order and higher order methods, first a Loewy decomposition is perfor
 **kovacic.mac** 
 Kovacic algorithm for solving second order linear ODE's with Liouvillian solutions. This algorithm is now part of maxima. This code is based on Smith (1984) and Saunders (1981) .
 
-**prellesinger.mac**
+**PS.mac**
 The [Prelle-Singer](https://github.com/bigfooted/maxima-odesolve/wiki/Prelle-Singer-Method) method for solving first order ODE's that have solutions that can be written as Liouvillian functions. This code is based on Shtokhamer (1988), Man (1993) and Duarte et al. 
 
 
