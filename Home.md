@@ -34,5 +34,4 @@ solves system of linear first order ODE's
 **rifsimp.mac**
 rewrite system of partial differential equations to simplified involutive form (needed for symmetry analysis)
 
-**prellesinger.mac** 
-The prelle-singer algorithm for first order ODE's whose solution can be written in terms of elementary functions
+
