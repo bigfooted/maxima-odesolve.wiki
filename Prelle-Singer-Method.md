@@ -32,9 +32,6 @@ where kamke1_64 is the ODE
 
 `kamke1_64 : 'diff(y,x,1)-sqrt((a*y^2+b*y+c)/(a*x^2+b*x+c));`
 
-The search for exponential factors is turned off and an implicit solution is returned. 
-
-
 
 
 optional arguments:
