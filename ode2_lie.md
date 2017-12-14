@@ -12,19 +12,17 @@ returns an integrating factor for the input ode. If the ode is of type 'missing 
 
 `(%i01) batch("ode2_lie.mac");DEBUGFLAG:1;display2d:false;`
 
-`(%i02) ode:'diff(y,x,2)=h('diff(y,x))/(x-y);`
+`(%i02) ode:'diff(y,x,2)=h('diff(y,x))/(x-y);
 
-`(%o03) 'diff(y,x,2) = h('diff(y,x,1))/(x-y)`
+(%o03) 'diff(y,x,2) = h('diff(y,x,1))/(x-y)`
 
-`(%i04) mu:ode2_lie(ode,y,x);`
-
-`(%o04) ('diff(y,x,1)-1)/h('diff(y,x,1))`
+`(%i04) mu:ode2_lie(ode,y,x);
+(%o04) ('diff(y,x,1)-1)/h('diff(y,x,1))`
 
 
 /* check if the solution is indeed an integrating factor of the ode: */
 
 `(%i05) isIntegratingFactor(mu,ode,y,x);`
-
 `(%o05) true`
 
 The result corresponds to the result in the paper [1].
