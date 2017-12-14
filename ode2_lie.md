@@ -1,7 +1,10 @@
 ode2_lie is a solver for second order nonlinear odes. It tries to find an integrating factor for the ode. With an integrating factor, you can then find a first integral of the ode. 
 
+
 Function: **ode2_lie**(ode,y,x)
 returns an integrating factor for the input ode. If the ode is of type 'missing y' (y"=f(x,y')) or is of type 'missing x' (y"=f(y,y')), then the ode is actually a first order ode in disguise and the first order ode will be returned. If the ode is exact,the integrating factor that determines exactness will be returned immediately (another integrating factor might be found with a symmetry search).
+
+
 example: (Kamke ode 136)
 
 /* first, load the file and put the output verbosity to a low value. 
@@ -32,6 +35,7 @@ Additionally, we can compute lambda-symmetries from the integrating factor:
 We can also compute a first integral directly  from the ode. 
 (%i08) firstIntegral(ode,y,x);
 (%o08) ['integrate(('diff(y,x,1)-1)/h('diff(y,x,1)),'diff(y,x,1)) = -log(y-x)]
+
 
 
 
