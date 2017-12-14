@@ -17,6 +17,7 @@ returns an integrating factor for the input ode. If the ode is of type 'missing 
 `(%o03) 'diff(y,x,2) = h('diff(y,x,1))/(x-y)`
 
 `(%i04) mu:ode2_lie(ode,y,x);`
+
 `(%o04) ('diff(y,x,1)-1)/h('diff(y,x,1))`
 
 
