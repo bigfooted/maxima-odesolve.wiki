@@ -13,6 +13,9 @@ Kovacic algorithm for solving second order linear ODE's with Liouvillian solutio
 **PS.mac**
 The [Prelle-Singer](https://github.com/bigfooted/maxima-odesolve/wiki/Prelle-Singer-Method) method for solving first order ODE's that have solutions that can be written as Liouvillian functions. This code is based on Shtokhamer (1988), Man (1993) and Duarte et al. 
 
+**ode2_lie.mac**
+[ode2_lie](https://github.com/bigfooted/maxima-odesolve/wiki/ode2_lie) is a solver for second order nonlinear ode's using lie point symmetries. The algorithm is based on the paper of Cheb-terrab and Roche, Integrating Factors for Second Order ODEs, J. Symbolic Computation 27 (1999). This method will try to find a first integral.
+
 
 ## To add: 
 
