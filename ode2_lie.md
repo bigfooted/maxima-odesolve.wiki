@@ -52,10 +52,18 @@ The first integral can be checked using the exact ode:
 `(%o09) true`
 
 
+Function:**odeconstruct**(mu,y,x)
+Find the general second order ode admitting a certain integrating factor 
+**example**
+To find the general second order ode admitting an integrating factor of the form mu(x,y),
 
-**example**: (Kamke ode 66)
+`(%i10) odeconstruct(mu(x,y),y,x);`
 
-(%i01) batch("ode2_lie.mac");DEBUGFLAG:1;display2d:false;
+`(%o10) 'diff(y,x,2) = -('diff(mu(x,y),y,1)*('diff(y,x,1))^2+('diff(%F(x,y,'diff(y,x,1)),y,1)+'diff(mu(x,y),x,1))*'diff(y,x,1)+'diff(%F(x,y,'diff(y,x,1)),x,1))/mu(x,y)`
+
+where %F(x,y,y') is a general function. This corresponds to the general second order ode
+y" = a(x,y)y'^2 + b(x,y)*y' + c(x,y)
+with a=-mu_y/mu, b=-(%F_y+mu_x)/mu, c=-%F_x/mu
 
 
 
