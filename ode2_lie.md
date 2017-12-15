@@ -46,8 +46,10 @@ We can also compute a first integral directly  from the ode.
 `(%o08) ['integrate(('diff(y,x,1)-1)/h('diff(y,x,1)),'diff(y,x,1)) = -log(y-x)]`
 
 The first integral can be checked using the exact ode:
-(%i09) isFirstIntegral(%[1],mu*(lhs(ode)-rhs(ode)),y,x);
-(%o09) true
+
+`(%i09) isFirstIntegral(%[1],mu*(lhs(ode)-rhs(ode)),y,x);`
+
+`(%o09) true`
 
 
 
