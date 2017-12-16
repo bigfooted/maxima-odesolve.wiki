@@ -67,8 +67,8 @@ with a=-mu_y/mu, b=-(%F_y+mu_x)/mu, c=-%F_x/mu
 
 
 
-References:
+**References:**
 
-[1] E.S. Cheb-terrab and A.D. Roche, Integrating Factors for Second-order ODEs, J. Symbolic Computation (1999) 27, 501-519
+[1] E.S. Cheb-terrab and A.D. Roche, Integrating Factors for Second-order ODEs, J. Symbolic Computation 27 (1999)
 
-[2] 
+[2] C. Muriel and J.L. Romero, First integrals, integrating factors and lambda-symmetries of second order differential equations, J. Phys. A: Math Theor. 42 (2009)
